@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I’m **Songyue Cai** (蔡松岳). I am currently a second-year M.S. student in Computer Science and Technology at the University of Electronic Science and Technology of China (UESTC), where I am advised by [Prof. Xiaofeng Zhu](https://scholar.google.com/citations?user=-bk1CrcAAAAJ&hl=zh-CN&authuser=1&oi=ao). My research interests include **few-shot learning, out-of-distribution detection, and vision-language models**.
+Hi, I’m **Songyue Cai** (蔡松岳). I am currently a third-year M.S. student in Computer Science and Technology at the University of Electronic Science and Technology of China (UESTC), where I am advised by [Prof. Xiaofeng Zhu](https://scholar.google.com/citations?user=-bk1CrcAAAAJ&hl=zh-CN&authuser=1&oi=ao). My research interests include **few-shot learning, out-of-distribution detection, and vision-language models**.
 
 ## 🔥 News
 - **2025.04**: 🎉🎉 Three papers are accepted by **IJCAI 2025**.
