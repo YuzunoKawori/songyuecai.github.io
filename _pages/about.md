@@ -22,12 +22,12 @@ Hi, I’m **Songyue Cai** (蔡松岳). I am currently a third-year M.S. student 
   **Songyue Cai**, Yujie Mo, Liang Peng, Yucheng Xie, Tao Tong, Xiaofeng Zhu
 
 - Strategy-Aware Parameter-Efficient Adaptation for LLM-based Auto-Bidding  
-  **arXiv**. [Paper](https://arxiv.org/pdf/2607.24232)
+  **arXiv**. [Paper](https://arxiv.org/pdf/2607.24232)    
   **Songyue Cai**, Lianyu Wang, Shan Gu, Ziru Xu, Jian Xu, Xiaofeng Zhu, Bo Zheng
 
 - Auto-Bidding with Disentangled Advertiser Profiles and Train-Free Adaptation  
-  **arXiv**. [Paper](https://arxiv.org/pdf/2609.21308)
-  **Songyue Cai**, Lianyu Wang, Shan Gu, Ziru Xu, Jian Xu, Xiaofeng Zhu, Bo Zheng
+  **arXiv**. [Paper](https://arxiv.org/pdf/2609.21308)    
+  **Songyue Cai**, Shan Gu, Wei Chen, Ziru Xu, Lianyu Wang, Jian Xu, Xiaofeng Zhu
     
 - Background Prompt for Few-Shot Out-of-Distribution Detection. 
   **arXiv**. [Paper](https://arxiv.org/pdf/2509.21055) [Code](https://github.com/YuzunoKawori/Mambo)  
